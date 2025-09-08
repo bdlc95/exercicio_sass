@@ -1,0 +1,26 @@
+@import 'base';
+@import 'variables'; // Opcional, se você não importou em outros módulos
+@import 'header';
+@import 'products';
+
+// Media queries podem ficar aqui, usando aninhamento para manter a organização
+@media screen and (max-width: 1023px) {
+    .container {
+        max-width: 80%;
+    }
+
+    .products {
+        grid-template-columns: repeat(2, 48.5%);
+        column-gap: 3%;
+    }
+}
+
+@media screen and (max-width: 767px) {
+    .products {
+        display: block;
+    }
+
+    .product-item {
+        margin-bottom: 32px;
+    }
+}
